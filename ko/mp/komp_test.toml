@@ -5,3 +5,7 @@ description = "Test runner for KFlat, and `testing`, the library tests are writt
 [[version]]
 version = "0.1.0"
 source = { git = "https://github.com/komp-co/komp-test", rev = "d27fe77226d6666cdbf459e4823eed74a0c890c2" }
+
+[[version]]
+version = "0.2.0"
+source = { git = "https://github.com/komp-co/komp-test", rev = "5630350474473a769bb3182e3a3f639cc981d205" }
