@@ -17,3 +17,7 @@ source = { git = "https://github.com/komp-co/kf-lsp", rev = "0ce11ce10a4f9dbc401
 [[version]]
 version = "0.4.0"
 source = { git = "https://github.com/komp-co/kf-lsp", rev = "b2cb56f6b360aa246507816f6ba6981f8c5b738d" }
+
+[[version]]
+version = "0.5.0"
+source = { git = "https://github.com/komp-co/kf-lsp", rev = "52e23c525ddd743921295832d6ba67b82c3697cb" }
