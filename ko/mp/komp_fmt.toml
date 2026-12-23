@@ -4,3 +4,7 @@ name = "komp_fmt"
 [[version]]
 version = "0.1.0"
 source = { git = "https://github.com/komp-co/komp-fmt", rev = "f013620f0088bdeeedbeb89cbb478568ddecea47" }
+
+[[version]]
+version = "0.2.0"
+source = { git = "https://github.com/komp-co/komp-fmt", rev = "ec2feb2730c40450025b4a0a023c22ff04ac6d99" }
