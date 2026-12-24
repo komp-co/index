@@ -137,3 +137,8 @@ checksum = "sha256:7fb9792f354e36e52ba719e2c2824bf61aee2a79de13a8693d871fac1e571
 version = "0.30.2"
 source = { tarball = "https://github.com/komp-co/kf-lang/releases/download/v0.30.2/kflat-0.30.2.tar.gz" }
 checksum = "sha256:c6db2469d4ee1a089e66efe8ba41ee1cbd394a44a5bc6ac2de68e437a992b11e"
+
+[[version]]
+version = "0.31.0"
+source = { tarball = "https://github.com/komp-co/kf-lang/releases/download/v0.31.0/kflat-0.31.0.tar.gz" }
+checksum = "sha256:f46e8b5dae3d51c788c27800bc974c8bbe71e3f51b24d4b625ff9e094fc3e26b"
