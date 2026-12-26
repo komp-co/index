@@ -1,0 +1,6 @@
+schema = 1
+name = "kf_raylib"
+
+[[version]]
+version = "0.1.0"
+source = { git = "https://github.com/komp-co/kf-raylib.git", rev = "4bcc56d1beb368e44213ce28028a22be9916ee97" }
